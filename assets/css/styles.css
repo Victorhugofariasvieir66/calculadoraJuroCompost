@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+:root{
+ --linear-grandient: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+#container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--linear-grandient);
+    color: #d1d5db;
+}
+#calculadora{
+    background-color: #262626;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(8.5px);
+    -webkit-backdrop-filter: blur(8.5px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap: 25px;
+}
+#calculadora h2{
+    font-size: 30px;
+    position: relative;
+}
+#calculadora h2::before{
+    position: absolute;
+    content: '';
+    height: 3px;
+    width: 150px;
+    background: linear-gradient(90deg, #38bdf8, #6d28d9, #4c1d95);
+    bottom: 5px;
+   }
+#input_box{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.input-field{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.input-field label{ 
+    font-size: 15px;
+    color:#c8ced6;
+    font-weight:  500;
+}
+.input-field input{
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #4c1d95;
+    color: #fff;
+    font-size: 17px;
+    padding: 5px ;
+    outline: none;
+}
+#result{
+   text-align: center; 
+}
+#total{
+    font-size: 40px;
+}
+#calculate, #reset{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: var(--linear-grandient);
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
